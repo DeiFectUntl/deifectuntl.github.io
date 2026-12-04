@@ -1,34 +1,37 @@
-<div class="iframe-container">
+<div class="apps-script-embed">
   <iframe
     src="https://script.google.com/a/macros/untl.edu.tl/s/AKfycbyfvswJdNN_MZKIvUPTc5rsAmHMzFspBZ8Ig87bdTEJ_gwEwLgT8nmUVa4RmYXrRZIE-A/exec"
-    title="Aplikasi Google Apps Script"
+    title="Aplikasi Google Apps Script UNTL"
     loading="lazy"
     allow="clipboard-write"
   ></iframe>
 </div>
 
 <style>
-  .iframe-container {
-    position: relative;
+  .apps-script-embed {
     width: 100%;
-    min-height: 600px;
-    aspect-ratio: 16 / 10;
-    border-radius: 8px;
+    max-width: 1200px; /* Batas lebar nyaman di layar besar/laptop */
+    margin: 0 auto; /* Posisi di tengah pada layar lebar */
+    height: clamp(520px, 82svh, 900px); /* Fleksibel mengikuti tinggi layar HP & laptop */
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
     overflow: hidden;
+    box-sizing: border-box;
   }
 
-  .iframe-container iframe {
-    position: absolute;
-    inset: 0;
+  .apps-script-embed iframe {
     width: 100%;
     height: 100%;
     border: 0;
+    display: block;
   }
 
-  @media (max-width: 768px) {
-    .iframe-container {
-      aspect-ratio: auto;
-      height: 80vh;
+  /* Penyesuaian khusus HP / layar kecil */
+  @media (max-width: 600px) {
+    .apps-script-embed {
+      height: 85svh;
+      min-height: 460px;
+      border-radius: 8px;
     }
   }
 </style>
