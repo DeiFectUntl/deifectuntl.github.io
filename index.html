@@ -1,44 +1,62 @@
-<div class="apps-script-embed">
-  <iframe
-    src="https://script.google.com/a/macros/untl.edu.tl/s/AKfycbyGBuNyKK7Dj81ZZhCuJNgOR3xeARoNlB55NyDBvy8CnFd5RIhmtwZFbs3C0sJM2OB5Cg/exec"
-    title="Aplikasi Google Apps Script UNTL"
-    loading="lazy"
-    allow="clipboard-write"
-  ></iframe>
-</div>
-
-<style>
-  .apps-script-embed {
-    width: 100%;
-    max-width: 970px;
-    min-width: 0; /* Mencegah overflow jika berada di dalam flex/grid */
-    margin: 0 auto;
-    height: 82vh; /* Fallback untuk browser HP lama */
-    height: clamp(520px, 82dvh, 900px); /* dvh lebih akurat saat address bar HP muncul/hilang */
-    border: 1px solid #e0e0e0;
-    border-radius: 10px;
-    overflow: hidden;
-    box-sizing: border-box;
-    background: #ffffff;
-  }
-
-  .apps-script-embed iframe {
-    width: 1px; /* Trik wajib agar iOS/Android tidak memaksa lebar desktop */
-    min-width: 100%;
-    max-width: 100%;
-    height: 100%;
-    border: 0;
-    display: block;
-  }
-
-  @media (max-width: 600px) {
-    .apps-script-embed {
-      height: 85vh;
-      height: 85dvh;
-      min-height: 460px;
-      border-radius: 8px;
-      overflow: auto;
-      -webkit-overflow-scrolling: touch; /* Scroll sentuh lebih halus di iOS */
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Exame Online - UNTL</title>
+  <style>
+    * {
+      box-sizing: border-box;
     }
-  }
-</style>
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #f1f5f9;
+      overflow-x: hidden;
+    }
+
+    .apps-script-embed {
+      width: 100%;
+      max-width: 970px;
+      height: 100vh;
+      height: 100dvh;
+      margin: 0 auto;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .apps-script-embed iframe {
+      width: 1px; /* Mencegah browser HP memaksa lebar desktop */
+      min-width: 100%;
+      max-width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    @media (min-width: 601px) {
+      body {
+        padding: 16px;
+      }
+      .apps-script-embed {
+        height: calc(100vh - 32px);
+        height: calc(100dvh - 32px);
+        border: 1px solid #e0e0e0;
+        border-radius: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="apps-script-embed">
+    <iframe
+      src="https://script.google.com/a/macros/untl.edu.tl/s/AKfycbyGBuNyKK7Dj81ZZhCuJNgOR3xeARoNlB55NyDBvy8CnFd5RIhmtwZFbs3C0sJM2OB5Cg/exec"
+      title="Aplikasi Google Apps Script UNTL"
+      allow="clipboard-write"
+    ></iframe>
+  </div>
+</body>
+</html>
